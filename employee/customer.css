@@ -1,0 +1,89 @@
+
+.cus {
+    max-width: 900px;
+    margin: 0 auto;
+    background-color: #fff;
+    padding: 20px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+
+h1 {
+    font-size: 25px;
+    margin-bottom: 20px;
+}
+
+.head {
+    display: flex;
+    margin-bottom: 20px; 
+
+}
+
+
+.search-bar input {
+    padding: 10px 20px;
+    width: 250px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    margin-left: 10px;
+}
+
+.btn-icon {
+    background-color: #f0f0f0;
+    border: none;
+    padding: 10px 15px;
+    cursor: pointer;
+    outline: none;
+    border-radius: 5px;
+    
+}
+
+.buttons {
+    padding: 10px 20px;
+    margin-bottom: 20px;
+}
+
+.btn-green {
+    background-color: #00bfa5;
+    padding: 10px 20px;
+    margin: 0 5px;
+    border: none;
+    border-radius: 4px;
+    color: #fff;
+    cursor: pointer;
+}
+.btn-green:hover {
+    background-color: green;
+    /* สีพื้นหลังเมื่อวางเมาส์บนปุ่ม */
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    border-radius: 10px; /* กำหนดขอบโค้ง */
+    overflow: hidden; /* ป้องกันขอบเขตของขอบ */
+    margin: 20px 0;
+    
+}
+
+th, td {
+    padding: 10px;
+    text-align: center;
+    border-bottom: 1px solid #ddd;
+    border-right: 1px solid #ddd;
+}
+
+th {
+    background-color: #00bfa5; /* สีพื้นหลังหัวตารางเข้ม */
+    color: white; /* สีขอบหัวตาราง */
+}
+
+tr:hover {
+    background-color: #f5f5f5;
+}
+
+/* Optional: Icons style */
+.bi {
+    font-size: 1.2rem;
+    margin-right: 5px;
+}
